@@ -1,0 +1,18 @@
+{
+  "id": "test_sess_1",
+  "created": "2026-02-06T00:15:33.406757",
+  "updated": "2026-02-06T00:15:33.406760",
+  "cwd": "/tmp",
+  "summary": "test",
+  "agents": {
+    "main": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ],
+      "summary": ""
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "sess_rt",
+  "created": "2026-02-06T00:15:33.509390",
+  "updated": "2026-02-06T00:15:33.509392",
+  "cwd": "/tmp/genco_test_o2ullhgh",
+  "summary": "",
+  "agents": {
+    "main": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        },
+        {
+          "role": "assistant",
+          "content": "hi there"
+        }
+      ],
+      "summary": ""
+    },
+    "coder": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "write code"
+        }
+      ],
+      "summary": ""
+    }
+  }
+}

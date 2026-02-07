@@ -1,0 +1,13 @@
+{
+  "id": "sess_b",
+  "created": "2026-02-06T00:15:33.458065",
+  "updated": "2026-02-06T00:15:33.458075",
+  "cwd": "/tmp/genco_test_vg8k0h7c",
+  "summary": "second",
+  "agents": {
+    "main": {
+      "messages": [],
+      "summary": ""
+    }
+  }
+}

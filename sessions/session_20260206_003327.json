@@ -1,0 +1,13 @@
+{
+  "id": "session_20260206_003327",
+  "created": "2026-02-06T00:34:03.260127",
+  "updated": "2026-02-06T00:34:03.260130",
+  "cwd": "/home/johndoe/Documents/AI_Projects/simple_agent/v5",
+  "summary": "",
+  "agents": {
+    "main": {
+      "messages": [],
+      "summary": ""
+    }
+  }
+}
